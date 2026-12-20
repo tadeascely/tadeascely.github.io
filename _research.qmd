@@ -68,7 +68,7 @@ Mass policy views are becoming increasingly factional: citizens' positions acros
 
 [Bringing the understudied countries of Central and Eastern Europe into the study of public opinion and political conflict.]{.area-intro}
 
-1) **Tadeas Cely**, Andrew Roberts. 2026. Signaling Good Practice: Trust in Political Science in Emerging Contexts. Forthcoming in *PS: Political Science & Politics*. [{{< iconify academicons open-access size=1.2em title='paper' >}}](https://osf.io/preprints/psyarxiv/wjqr3_v1) [{{< iconify iconoir presentation size=1.2em title='slides' >}}](https://tadeascely.github.io/pst) [{{< iconify circle-flags cz size=1.2em title='cz' >}}](https://tadeascely.github.io/pst_cz.html)
+1) **Tadeas Cely**, Andrew Roberts. 2026. Signaling Good Practice: Trust in Political Science in Emerging Contexts. Forthcoming in *PS: Political Science & Politics*. [{{< iconify academicons open-access size=1.2em title='paper' >}}](https://doi.org/10.31234/osf.io/wjqr3_v3) [{{< iconify iconoir presentation size=1.2em title='slides' >}}](https://tadeascely.github.io/pst) [{{< iconify circle-flags cz size=1.2em title='cz' >}}](https://tadeascely.github.io/pst_cz.html)
 
     <details class="abstract"><summary>Abstract</summary>
 
