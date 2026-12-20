@@ -148,7 +148,40 @@ html {
   }
 }
 
+.hero-areas {
+  margin-top: 1.1rem;
+
+  p {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0;
+  }
+
+  a {
+    padding: 0.2rem 0.7rem;
+    border-radius: 999px;
+    background: $navy-pale;
+    font-size: 0.82rem;
+    font-weight: 500;
+    transition: background 0.2s ease, color 0.2s ease;
+
+    &:hover { background: $navy; color: #fff; }
+  }
+}
+
+.hero-areas-label {
+  flex-basis: 100%;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $muted;
+}
+
 @media (max-width: 767.98px) {
+  .hero-areas p { justify-content: center; }
   .hero {
     grid-template-columns: 1fr;
     gap: 1.25rem;
@@ -193,41 +226,81 @@ h3 {
   margin-bottom: 0.75rem;
 }
 
-/* ---------- Experience timeline ---------- */
+/* ---------- Affiliations timeline ---------- */
 
-.timeline ul {
+.timeline > ul {
   list-style: none;
   margin: 1.5rem 0 0 0.4rem;
   padding-left: 1.75rem;
   border-left: 2px solid $navy-pale;
+}
+
+.timeline li {
+  position: relative;
+  margin-bottom: 1.1rem;
+
+  &:last-child { margin-bottom: 0; }
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: calc(-1.75rem - 8px);
+    top: 0.45em;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: $paper;
+    border: 3px solid $navy;
+  }
+
+  strong { color: $navy; }
+}
+
+/* First entry is incoming (dashed), second is the current position (filled) */
+.timeline > ul > li:nth-child(1)::before { border-style: dotted; }
+.timeline > ul > li:nth-child(2)::before { background: $navy; }
+
+/* Visits during the PhD sit inside the PhD entry, shifted right */
+.timeline li ul {
+  list-style: none;
+  margin: 0.9rem 0 0 0.2rem;
+  padding-left: 1.4rem;
+  border-left: 2px dotted $rule;
 
   li {
-    position: relative;
-    margin-bottom: 1.1rem;
-
-    &:last-child { margin-bottom: 0; }
+    margin-bottom: 0.8rem;
+    font-size: 0.95rem;
 
     &::before {
-      content: "";
-      position: absolute;
-      left: calc(-1.75rem - 8px);
-      top: 0.45em;
-      width: 14px;
-      height: 14px;
-      border-radius: 50%;
-      background: $paper;
-      border: 3px solid $navy;
+      left: calc(-1.4rem - 6px);
+      width: 10px;
+      height: 10px;
+      border-width: 2px;
+      border-color: $navy-light;
     }
-
-    &:first-child::before { background: $navy; }
-
-    strong { color: $navy; }
   }
+}
+
+.timeline-date {
+  float: right;
+  margin-left: 1rem;
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  color: $muted;
+  white-space: nowrap;
 }
 
 .timeline-note {
   color: $muted;
   font-size: 0.92rem;
+}
+
+@media (max-width: 575.98px) {
+  .timeline-date {
+    float: none;
+    display: block;
+    margin: 0;
+  }
 }
 
 /* ---------- Personal: latest read / latest hike ---------- */
@@ -306,15 +379,17 @@ h3 {
     background: $card;
     border: 1px solid transparent;
     border-radius: $border-radius;
-    padding: 0.85rem 1.1rem 0.85rem 3rem;
-    margin-bottom: 0.75rem;
+    padding: 0.5rem 0.9rem 0.5rem 2.3rem;
+    margin-bottom: 0.4rem;
+    font-size: 0.88rem;
+    line-height: 1.5;
     transition: box-shadow 0.2s ease, border-color 0.2s ease;
 
     &::before {
       content: counter(pub);
       position: absolute;
-      left: 1.1rem;
-      top: 0.85rem;
+      left: 0.9rem;
+      top: 0.5rem;
       font-family: $headings-font-family;
       font-weight: 700;
       color: $navy-light;
@@ -337,24 +412,49 @@ h3 {
   }
 }
 
+#research {
+  h3 {
+    font-size: 1.12rem;
+    margin-top: 1.4rem;
+    margin-bottom: 0.25rem;
+  }
+
+  ol { margin-bottom: 0; }
+}
+
+.area-intro {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.88rem;
+  color: $muted;
+}
+
+#research section > p:has(.area-intro) { margin-bottom: 0; }
+
 /* Job market paper: highlighted card above the publication lists */
 .jmp-card {
   background: $navy-pale;
   border-left: 4px solid $navy;
   border-radius: $border-radius;
-  padding: 1rem 1.25rem;
+  padding: 0.65rem 1rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
 
   p { margin: 0; }
   strong { color: $navy; }
 }
 
-/* Folded abstracts (<details class="abstract">) */
+/* Folded abstracts (<details class="abstract">), toggle placed at the end of the citation */
+#research ol > li > p:first-child,
+.jmp-card > p:first-child { display: inline; }
+
 details.abstract {
-  margin: 0.45rem 0 0;
+  display: inline;
+  margin: 0 0 0 0.5rem;
 
   summary {
-    display: flex;
-    width: fit-content;
+    display: inline-flex;
+    vertical-align: baseline;
     align-items: center;
     gap: 0.35rem;
     list-style: none;
@@ -387,19 +487,126 @@ details.abstract {
   &[open] summary::before { transform: rotate(45deg); }
 
   > p {
-    margin: 0.6rem 0 0.2rem !important;
-    font-size: 0.93rem;
-    line-height: 1.6;
+    display: block;
+    margin: 0.4rem 0 0.2rem !important;
+    font-size: 0.86rem;
+    line-height: 1.55;
     color: $muted;
   }
 }
 
 /* ---------- Teaching ---------- */
 
-#teaching figure figcaption {
-  margin-top: 0.5rem;
-  font-size: 0.88rem;
+#teaching h3,
+#service h3 {
+  font-size: 1.12rem;
+  margin-top: 1.6rem;
+  margin-bottom: 0.6rem;
+}
+
+.course-index p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1rem;
+
+  a {
+    padding: 0.2rem 0.7rem;
+    border-radius: 999px;
+    background: $navy-pale;
+    font-size: 0.82rem;
+    font-weight: 500;
+    transition: background 0.2s ease, color 0.2s ease;
+
+    &:hover { background: $navy; color: #fff; }
+  }
+}
+
+.course {
+  background: $card;
+  border-radius: $border-radius;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+
+  &::after { content: ""; display: table; clear: both; }
+
+  p { margin: 0 0 0.35rem; }
+  p:last-child { margin-bottom: 0; }
+  strong { color: $navy; font-size: 1rem; }
+}
+
+.course-meta {
+  font-size: 0.82rem;
   color: $muted;
+}
+
+.course-label {
+  margin-right: 0.35rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $navy-light;
+}
+
+.btn.course-syllabus {
+  float: right;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0 0 0.4rem 0.75rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.slide-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+
+  @media (max-width: 575.98px) { grid-template-columns: 1fr; }
+
+  figure { margin: 0; }
+
+  iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border: 1px solid $rule;
+    border-radius: 6px;
+    background: #fff;
+  }
+
+  figcaption {
+    margin-top: 0.3rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: $muted;
+  }
+}
+
+/* One-line entries in Teaching Assistance and Service */
+.ta-list ul,
+.service-list ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+
+  li { margin-bottom: 0.35rem; }
+  li::marker { color: $navy-light; }
+  strong { color: $navy; }
+}
+
+#service section > p {
+  font-size: 0.9rem;
+  line-height: 1.6;
 }
 
 /* ---------- Footer spacing ---------- */

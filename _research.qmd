@@ -3,19 +3,19 @@ My research spans the fields of political psychology, communication and institut
 ### Job Market Paper
 
 ::: {.jmp-card}
-**Tadeas Cely**. Constrained by Partisan Morality: A Moral Account of Ideological Alignment. *Available upon request* [{{< iconify bi envelope size=1.2em title='request by email' >}}](mailto:tadeascely@ps.au.dk)
+**Tadeas Cely**. Constrained by Partisan Morality: Ideological Alignment under Competing Moral Frames. *Available upon request* [{{< iconify bi envelope size=1.2em title='request by email' >}}](mailto:tadeascely@ps.au.dk)
 
 <details class="abstract"><summary>Abstract</summary>
 
-Mass policy views are becoming increasingly factional: citizens' positions across issues ever more predictably fall on the liberal or conservative side. Despite its impact on the dynamics of disagreement, we lack a theoretical account of ideological alignment that would provide a personal motivation, conceptual boundaries or a psychological mechanism for it. In this paper, I advance and test a moral account of ideological alignment. Parties offer competing moral frames on policy, and citizens, driven by the need to see themselves as moral, respond to these partisan narratives. As a result, their beliefs become more consistent with one another and with their prior attachments. Using a comprehensive database of congressional e-newsletters (2010-2025, N = 164,750), I show that the moralization of policy is a growing communication strategy, used robustly and symmetrically by both parties. To obtain causal evidence, I expose citizens to either competing moral or competing instrumental frames. Two experiments varying the invoked moral intuitions, framed issues and downstream attitudes support the argument (N = 2,300, *second in progress*). Further causal exploration is consistent with the proposed mechanism. This study provides the first causal evidence of how elites can induce ideological alignment across many attitudes.
+Mass policy views are becoming increasingly factional: citizens' positions across issues ever more predictably fall on the liberal or conservative side. Despite its impact on the dynamics of disagreement, we lack an account of how it can originate in elite communication: one that traces a direct path from politicians to citizens and specifies why citizens' beliefs would align in response. In this paper, I advance and test a moral account of ideological alignment. Parties offer competing moral frames on policy, and citizens, driven by the need to see themselves as moral, respond to these partisan narratives. As a result, their beliefs become more consistent with one another and with their prior attachments. Using a comprehensive database of congressional e-newsletters (2010-2025, N = 164,750), I show that the moralization of policy is a growing communication strategy, used robustly and symmetrically by both parties. To obtain causal evidence, I expose citizens to either competing moral or competing instrumental frames. Two survey experiments varying the invoked moral intuitions, framed issues and downstream attitudes support the argument (N = 2,300 each). Further causal exploration is consistent with the proposed mechanism. This study shows that elites can directly induce ideological alignment across many attitudes.
 
 </details>
 :::
 
 
-### Public Opinion Polarization
+### Ideology and Opinion Polarization {#ideology}
 
-My flagship research addresses the sources and consequences of deep-seated political disagreement across a broad range of issues. I show how such ideological disagreement shapes affective reactions and how beliefs are structured and constrained differently across European countries and partisan camps.
+[How ideological disagreement shapes affective reactions and how beliefs are structured and constrained across European countries and partisan camps.]{.area-intro}
 
 1)  **Tadeas Cely**. 2026. Hatred Takes An Ideologue: Recognizable Belief Patterns Lead to More Animosity and Disagreement. Political Behavior 48: 773–797. [{{< iconify academicons open-access size=1.2em title='paper' >}}](https://doi.org/10.1007/s11109-025-10049-z) [{{< iconify academicons open-materials size=1.2em title='replication' >}}](https://github.com/tadeascely/ideologue)
 
@@ -43,9 +43,9 @@ My flagship research addresses the sources and consequences of deep-seated polit
     </details>
   
 
-### Democratic Backsliding
+### Democratic Commitment {#commitment}
 
-Alongside polarization, democratic backsliding is a severe political threat that endangers civil rights and social harmony. My work primarily focuses on the role of individuals—voters and citizens—in preventing such backsliding. I also study interventions that help citizens serve as more reliable safeguards of democracy.
+[The role of voters and citizens in preventing backsliding, and interventions that help them safeguard democracy.]{.area-intro}
 
 1)  **Tadeas Cely**, Marc S Jacob, Sean J Westwood. 2026. Levels of Office and Voter Accountability for Democratic Norm Violations. Public Opinion Quarterly 90 (2): 310–335.  [{{< iconify academicons open-access size=1.2em title='preprint' >}}](https://osf.io/preprints/psyarxiv/qt3wp_v1) [{{< iconify academicons open-materials size=1.2em title='replication' >}}](https://doi.org/10.7910/DVN/87SZYD) [{{< iconify academicons doi size=1.2em title='DOI' >}}](https://doi.org/10.1093/poq/nfag004)
 
@@ -64,9 +64,9 @@ Alongside polarization, democratic backsliding is a severe political threat that
     </details>
 
 
-### Comparative Political Behavior
+### Comparative Political Behavior {#comparative}
 
-Studying public opinion and polarization has led me to reflect on a persistent gap. Despite few substantial reasons, Central and Eastern European countries are often omitted from such studies. Very little is known about political conflict in this region, which lies adjacent to the often-studied Western Europe. Together with my co-authors, we set out to fill this gap.
+[Bringing the understudied countries of Central and Eastern Europe into the study of public opinion and political conflict.]{.area-intro}
 
 1) **Tadeas Cely**, Andrew Roberts. 2026. Signaling Good Practice: Trust in Political Science in Emerging Contexts. Forthcoming in *PS: Political Science & Politics*. [{{< iconify academicons open-access size=1.2em title='paper' >}}](https://osf.io/preprints/psyarxiv/wjqr3_v1) [{{< iconify iconoir presentation size=1.2em title='slides' >}}](https://tadeascely.github.io/pst) [{{< iconify circle-flags cz size=1.2em title='cz' >}}](https://tadeascely.github.io/pst_cz.html)
 
@@ -92,9 +92,3 @@ Studying public opinion and polarization has led me to reflect on a persistent g
     The media and political actors play a crucial role in shaping public attention, not only by selecting which issues to highlight but also by framing them in ways that influence public perception and engagement. Given the increasing prominence of moralized discourse in political communication, we examine whether moral framing is more effective in capturing public attention compared to factual framing, which relies on empirical evidence and rational argumentation. To examine this question, we conducted two preregistered experimental studies using different methods to measure attention: an eye-tracking experiment (N = 99) and a large-scale online survey (N = 1563). Participants were exposed to political issues that are not predominantly associated with either type of framing and were randomly assigned to conditions where the issues were framed either morally or factually. Our findings indicate that moral framing does not consistently attract more attention than factual framing. In fact, in some situations, factual frames were associated with slightly higher levels of audience attention. Understanding these dynamics is crucial in an age of information overload, when competition for public attention is intense and public debate is often dominated by emotional or value-driven messages. Additionally, our research contributes to ongoing debates about the implications of moral framing, particularly its potential to polarize audiences or divert attention from evidence-based decision-making.
 
     </details>
-
-4)  **Tadeas Cely**, Lenka Hrbkova, Matej Jungwirth. Structures in Our Heads: Collective Identities and Partisan Alignment in Eastern Europe \| *Under Review*
-
-
-
-

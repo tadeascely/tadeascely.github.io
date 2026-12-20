@@ -26,23 +26,32 @@ I am a postdoctoral researcher at Aarhus University, where I work on the project
 [{{< iconify bi envelope >}} Email](mailto:tadeascely@ps.au.dk){.btn .btn-primary}
 [{{< iconify bi file-earmark-pdf >}} CV](Tadeáš_Celý___Curriculum_Vitae.pdf){.btn .btn-outline-primary}
 :::
+
+::: {.hero-areas}
+[Research areas]{.hero-areas-label}
+[Ideology and Opinion Polarization](#ideology)
+[Democratic Commitment](#commitment)
+[Comparative Political Behavior](#comparative)
+:::
 :::
 
 :::
 
-## Formative Experiences {#experience}
+## Affiliations {#affiliations}
 
 ::: {.timeline}
-- **Aarhus University** · Postdoctoral Researcher · *current*\
-  [EPOVB Early-Career Fellowship (APSA)]{.timeline-note}
-- **University of Zurich** · Visiting Researcher\
-  [Department of Political Science]{.timeline-note}
-- **Dartmouth College** · Fulbright Fellow\
-  [Polarization Research Lab · Department of Government]{.timeline-note}
-- **University of Vienna** · AKTION Fellow\
-  [Department of Government]{.timeline-note}
-- **Masaryk University** · PhD studies in Czechia\
+- [from Sep 2027]{.timeline-date}**European University Institute** · Max Weber Fellow · *incoming*\
+  [Max Weber Programme, Florence]{.timeline-note}
+- [2025 – 2027]{.timeline-date}**Aarhus University** · Postdoctoral Researcher · *current*\
+  [Advertising Democracy project · EPOVB Early-Career Fellowship (APSA)]{.timeline-note}
+- [2021 – 2025]{.timeline-date}**Masaryk University** · PhD in Political Science\
   [Jacques Rupnik Prize (EUI) · Vice-Rector's Award for Excellent PhD Students]{.timeline-note}
+    - [Nov – Dec 2024]{.timeline-date}**University of Zurich** · Visiting Researcher\
+      [Department of Political Science]{.timeline-note}
+    - [Sep 2023 – May 2024]{.timeline-date}**Dartmouth College** · Fulbright Fellow\
+      [Polarization Research Lab · Department of Government]{.timeline-note}
+    - [Jan – May 2023]{.timeline-date}**University of Vienna** · AKTION Fellow\
+      [Department of Government]{.timeline-note}
 :::
 
 ### Personal
