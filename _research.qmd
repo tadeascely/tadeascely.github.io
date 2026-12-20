@@ -3,13 +3,25 @@ My research spans the fields of political psychology, communication and institut
 ### Job Market Paper
 
 ::: {.jmp-card}
-**Tadeas Cely**. Constrained by Partisan Morality: Ideological Alignment under Competing Moral Frames. *Available upon request* [{{< iconify bi envelope size=1.2em title='request by email' >}}](mailto:tadeascely@ps.au.dk)
+::: {.jmp-thumb}
+[![](pictures/jmp_page1.png){fig-alt="First page of the job market paper draft"}](https://drive.google.com/file/d/1FYW113RtqJTAtAN7JNNBgk-r5RiTSt1g/view?usp=sharing)
+:::
+
+::: {.jmp-body}
+[Constrained by Partisan Morality: Ideological Alignment under Competing Moral Frames](https://drive.google.com/file/d/1FYW113RtqJTAtAN7JNNBgk-r5RiTSt1g/view?usp=sharing){.jmp-title}
+
+**Tadeas Cely** · Working paper (draft)
+
+::: {.jmp-actions}
+[{{< iconify bi file-earmark-text >}} Read the draft](https://drive.google.com/file/d/1FYW113RtqJTAtAN7JNNBgk-r5RiTSt1g/view?usp=sharing){.btn .btn-sm .btn-primary}
 
 <details class="abstract"><summary>Abstract</summary>
 
 Mass policy views are becoming increasingly factional: citizens' positions across issues ever more predictably fall on the liberal or conservative side. Despite its impact on the dynamics of disagreement, we lack an account of how it can originate in elite communication: one that traces a direct path from politicians to citizens and specifies why citizens' beliefs would align in response. In this paper, I advance and test a moral account of ideological alignment. Parties offer competing moral frames on policy, and citizens, driven by the need to see themselves as moral, respond to these partisan narratives. As a result, their beliefs become more consistent with one another and with their prior attachments. Using a comprehensive database of congressional e-newsletters (2010-2025, N = 164,750), I show that the moralization of policy is a growing communication strategy, used robustly and symmetrically by both parties. To obtain causal evidence, I expose citizens to either competing moral or competing instrumental frames. Two survey experiments varying the invoked moral intuitions, framed issues and downstream attitudes support the argument (N = 2,300 each). Further causal exploration is consistent with the proposed mechanism. This study shows that elites can directly induce ideological alignment across many attitudes.
 
 </details>
+:::
+:::
 :::
 
 

@@ -433,10 +433,14 @@ h3 {
 
 /* Job market paper: highlighted card above the publication lists */
 .jmp-card {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 1.25rem;
+  align-items: start;
   background: $navy-pale;
   border-left: 4px solid $navy;
   border-radius: $border-radius;
-  padding: 0.65rem 1rem;
+  padding: 1rem 1.15rem;
   font-size: 0.88rem;
   line-height: 1.5;
 
@@ -444,9 +448,72 @@ h3 {
   strong { color: $navy; }
 }
 
+/* First page of the draft, shown as a small paper thumbnail */
+.jmp-thumb {
+  p { margin: 0; }
+
+  a { display: block; }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #fff;
+    border: 1px solid $rule;
+    border-radius: 3px;
+    box-shadow: 0 2px 6px rgba(31, 36, 48, 0.12), 0 8px 20px rgba(31, 36, 48, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  a:hover img {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(31, 36, 48, 0.16), 0 12px 28px rgba(31, 36, 48, 0.12);
+  }
+}
+
+.jmp-body {
+  > p + p { margin-top: 0.35rem; }
+
+  .jmp-title {
+    font-family: $headings-font-family;
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: $ink;
+    text-decoration: none;
+
+    &:hover { color: $navy; text-decoration: underline; }
+  }
+}
+
+.jmp-actions {
+  margin-top: 0.8rem;
+
+  > p { display: inline; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    border-radius: 999px;
+    padding: 0.3rem 0.9rem;
+    font-weight: 500;
+  }
+
+  details.abstract { margin-left: 0.75rem; }
+}
+
+@media (max-width: 575.98px) {
+  .jmp-card {
+    grid-template-columns: 90px 1fr;
+    gap: 0.9rem;
+    padding: 0.85rem;
+  }
+  .jmp-body .jmp-title { font-size: 1rem; }
+}
+
 /* Folded abstracts (<details class="abstract">), toggle placed at the end of the citation */
-#research ol > li > p:first-child,
-.jmp-card > p:first-child { display: inline; }
+#research ol > li > p:first-child { display: inline; }
 
 details.abstract {
   display: inline;
